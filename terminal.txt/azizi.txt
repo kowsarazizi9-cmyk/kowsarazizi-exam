@@ -1,0 +1,332 @@
+S7-12@SITE7-12 UCRT64 ~
+$ git clone https://github.com/kowsarazizi9-cmyk/kowsarazizi-exam.git
+Cloning into 'kowsarazizi-exam'...
+warning: You appear to have cloned an empty repository.
+
+S7-12@SITE7-12 UCRT64 ~
+$ cd kowsarazizi-exam
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git status 
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git remote -v
+origin  https://github.com/kowsarazizi9-cmyk/kowsarazizi-exam.git (fetch)
+origin  https://github.com/kowsarazizi9-cmyk/kowsarazizi-exam.git (push)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git config --global user.name "kowsarazizi"
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git config --global user.email "kowsarazizi9@gmail.com"
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ cd ..
+
+S7-12@SITE7-12 UCRT64 ~
+$ cd kowsarazizi-exam
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ echo "exam Git" > a.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git add a.txt
+warning: in the working copy of 'a.txt', LF will be replaced by CRLF the next time Git touches it
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git commit -m "add a.txt"
+[main (root-commit) 2720dae] add a.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 a.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git log
+commit 2720dae699fe7b7dd515bdcf4d214ea5dc31cdd3 (HEAD -> main)
+Author: kowsarazizi <kowsarazizi9@gmail.com>
+Date:   Sat Dec 5 21:51:21 2026 -0800
+
+    add a.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git branch 
+* main
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git branch feature/loyalty
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git switch feature/loyalty 
+Switched to branch 'feature/loyalty'
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ echo b > b.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git commit -m "add b.txt in branch loyalty"
+On branch feature/loyalty
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        b.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git add b.txt 
+warning: in the working copy of 'b.txt', LF will be replaced by CRLF the next time Git touches it
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git commit -m "add b.txt in branch loyalty"
+[feature/loyalty 63208fd] add b.txt in branch loyalty
+ 1 file changed, 1 insertion(+)
+ create mode 100644 b.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git switch main 
+Switched to branch 'main'
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git switch -c feature/seasonal
+Switched to a new branch 'feature/seasonal'
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/seasonal)
+$ echo c > c.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/seasonal)
+$ git add c.txt 
+warning: in the working copy of 'c.txt', LF will be replaced by CRLF the next time Git touches it
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/seasonal)
+$ git commit -m "add c.txt"
+[feature/seasonal 7b82b32] add c.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 c.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/seasonal)
+$ git switch main 
+Switched to branch 'main'
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 214 bytes | 214.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/kowsarazizi9-cmyk/kowsarazizi-exam.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ echo README.md > README.md
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ code README.md 
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git commit -m "403644188 add hinformation"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        README.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git add README.md 
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git commit -m "403644188 add hinformation"
+[main 6ed4116] 403644188 add hinformation
+ 1 file changed, 3 insertions(+)
+ create mode 100644 README.md
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git push
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 339 bytes | 339.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/kowsarazizi9-cmyk/kowsarazizi-exam.git
+   2720dae..6ed4116  main -> main
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git switch -c feature/iss
+Switched to a new branch 'feature/iss'
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/iss)
+$ touch summary.py
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/iss)
+$ code summary.py 
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/iss)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git push
+Everything up-to-date
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git switch -c feature/tet1
+Switched to a new branch 'feature/tet1'
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ echo test > test.py
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ code test.py 
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ git rm test.py cart.py
+fatal: pathspec 'test.py' did not match any files
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ echo cart > cart.py
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ code cart.py 
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ git add cart.py 
+warning: in the working copy of 'cart.py', LF will be replaced by CRLF the next time Git touches it
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ git commit -m "add function round_to_five"
+[feature/tet1 058dcd0] add function round_to_five
+ 1 file changed, 1 insertion(+)
+ create mode 100644 cart.py
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/tet1)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git merge feature/tet1 
+Updating 6ed4116..058dcd0
+Fast-forward
+ cart.py | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 cart.py
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git log --oneline --graph --all
+* 058dcd0 (HEAD -> main, feature/tet1) add function round_to_five
+* 6ed4116 (origin/main, feature/iss) 403644188 add hinformation
+| * 7b82b32 (feature/seasonal) add c.txt
+|/  
+| * 63208fd (feature/loyalty) add b.txt in branch loyalty
+|/  
+* 2720dae add a.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git merge feature/loyalty 
+Merge made by the 'ort' strategy.
+ b.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 b.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git diff
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git merge feature/seasonal 
+Merge made by the 'ort' strategy.
+ c.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 c.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git diff --sateged 
+error: invalid option: --sateged
+usage: git diff [<options>] [<commit>] [--] [<path>...]
+   or: git diff [<options>] --cached [--merge-base] [<commit>] [--] [<path>...]
+   or: git diff [<options>] [--merge-base] <commit> [<commit>...] <commit> [--] [<path>...]
+   or: git diff [<options>] <commit>...<commit> [--] [<path>...]
+   or: git diff [<options>] <blob> <blob>
+   or: git diff [<options>] --no-index [--] <path> <path> [<pathspec>...]
+
+common diff options:
+  -z            output diff-raw with lines terminated with NUL.
+  -p            output patch format.
+  -u            synonym for -p.
+  --patch-with-raw
+                output both a patch and the diff-raw format.
+  --stat        show diffstat instead of patch.
+  --numstat     show numeric diffstat instead of patch.
+  --patch-with-stat
+                output a patch and prepend its diffstat.
+  --name-only   show only names of changed files.
+  --name-status show names and status of changed files.
+  --full-index  show full object name on index lines.
+  --abbrev=<n>  abbreviate object names in diff-tree header and diff-raw.
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git switch feature/loyalty 
+Switched to branch 'feature/loyalty'
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ echo "line1 -> A" aa.txt
+line1 -> A aa.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git add aa.txt
+fatal: pathspec 'aa.txt' did not match any files
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ echo "line1 -> A" > aa.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git add aa.txt
+warning: in the working copy of 'aa.txt', LF will be replaced by CRLF the next time Git touches it
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git commit -m "Add aa.txt"
+[feature/loyalty b2748fa] Add aa.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 aa.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (feature/loyalty)
+$ git switch main 
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 5 commits.
+  (use "git push" to publish your local commits)
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ echo "line1 -> B" > aa.txt
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git merge feature/loyalty 
+error: The following untracked working tree files would be overwritten by merge:
+        aa.txt
+Please move or remove them before you merge.
+Aborting
+Merge with strategy ort failed.
+
+S7-12@SITE7-12 UCRT64 ~/kowsarazizi-exam (main)
+$ git push
+Enumerating objects: 15, done.
+Counting objects: 100% (15/15), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (10/10), done.
+Writing objects: 100% (13/13), 1.19 KiB | 1.19 MiB/s, done.
+Total 13 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), done.
+To https://github.com/kowsarazizi9-cmyk/kowsarazizi-exam.git
+   6ed4116..161ed73  main -> main
